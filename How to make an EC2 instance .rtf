@@ -1,0 +1,44 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2761
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 HelveticaNeue-Bold;\f1\fnil\fcharset0 HelveticaNeue;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab560
+\pard\pardeftab560\partightenfactor0
+
+\f0\b\fs40 \cf0 AWS How to create an EC2 Instance\
+\pard\pardeftab560\slleading20\pardirnatural\partightenfactor0
+
+\f1\b0\fs26 \cf0 \
+\pard\pardeftab560\slleading20\partightenfactor0
+\cf0 \
+\
+\
+\
+1. Login to \'91AWS\'92 console under IAM account\
+2. Type \'91EC2\'92 in the search bar then click on it\
+3. Lefthand side of the screen find \'91security group\'92\
+4. Click create security group in orange\
+5. Name the security group anything you want doesn\'92t matter\
+6. Set up \'91inbound rules\'92\
+7. For inbound rules set the "sever" at "http" \
+8. The set the "source" to "IPV4"\
+9. For \'91outbound rules\'92 never touch. (LEAVE IT ALONE)\
+10. Click Create security group in orange\
+11. Go to github and go to Theo's script and copy raw file\
+12. Go on "Instance" and click " launch Instance"\
+13. Name the web sever\
+14. Leave "AMI" at default and leave "instance type" at default \
+15. Go to "key pair" and select " proceed without key pair"\
+16. Scroll down to Network Settings and click "select existing Security group"\
+17. Select the security group you created\
+18. Open up "Advance details" and scroll all the way down to "user data"\
+19. Paste the script that was copied from theo's github\
+20. Then click "launch Instance"\
+21. Click Instance ID located within the green box\
+22. Copy the "public DNS"\
+23. Open up a new tab and type "http://"  then paste the rest of the copied public DNS the press enter\
+24. Your EC2 instance should show up on the screen and be up and running where the webserver can be accessed.\
+How to Tear down and dismantle EC2 Instances:\
+- when you are finished go to "Instances" right click the instance and then click "terminate Instance"\
+- You can also go to the existing security groups and right click those too to delete them }
